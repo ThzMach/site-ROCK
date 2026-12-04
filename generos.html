@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gêneros & Músicas | Estação do Rock</title>
+  <link rel="stylesheet" href="style.css">
+   <link rel="icon" href="./images/12058318.png" type="image/png">
+</head>
+<body>
+
+  <header>
+    <div class="logo-area">
+      <button type="button" class="btn-voltar" onclick="voltarPagina()"> Voltar</button>
+      <a href="index.html" class="logo">
+        ESTAÇÃO DO ROCK
+        <span>GÊNEROS & MÚSICAS</span>
+      </a>
+    </div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="historia.html">História & Essência</a></li>
+        <li><a href="artistas.html">Artistas & Bandas</a></li>
+        <li><a href="generos.html" class="active">Gêneros & Músicas</a></li>
+        <li><a href="instrumentos.html">Instrumentos</a></li>
+        <li><a href="videos.html">Vídeos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1 class="section-title">Gêneros do Rock & Músicas</h1>
+    <p class="lead-text">
+      Selecione um gênero nas abas abaixo para ler uma explicação detalhada sobre o estilo e ver a lista de músicas com botão para abrir a seção de vídeos.
+    </p>
+
+    <div class="genre-pills">
+      <button type="button" class="pill active" onclick="selecionarGenero('classic', this)">Classic &amp; Hard Rock</button>
+      <button type="button" class="pill" onclick="selecionarGenero('metal', this)">Heavy &amp; Thrash Metal</button>
+      <button type="button" class="pill" onclick="selecionarGenero('grunge', this)">Grunge</button>
+      <button type="button" class="pill" onclick="selecionarGenero('punk', this)">Punk Rock</button>
+      <button type="button" class="pill" onclick="selecionarGenero('prog', this)">Rock Progressivo</button>
+      <button type="button" class="pill" onclick="selecionarGenero('alternativo', this)">Rock Alternativo &amp; Britpop</button>
+      <button type="button" class="pill" onclick="selecionarGenero('nacional', this)">Rock Nacional</button>
+    </div>
+
+    <div class="box-detalhe" id="painel-genero">
+      <span class="tag" id="genero-tag">Anos 60 &amp; 70</span>
+      <h2 id="genero-titulo" style="font-size: 2rem; margin: 8px 0 12px;">Classic &amp; Hard Rock</h2>
+      <p id="genero-desc" style="margin-bottom: 22px;"></p>
+
+      <h3 style="color: var(--accent-hover); margin-bottom: 8px;">Músicas Relacionadas (Ir para a Seção de Vídeos)</h3>
+      <ul id="genero-musicas" style="list-style: none; margin-left: 0;"></ul>
+    </div>
+  </main>
+
+  <footer>
+    <p>Desenvolvido por: <strong>Thiago Machado de Lemos - 2DS🦇</strong> • Estação do Rock &copy; 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

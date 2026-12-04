@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Artistas & Bandas | Estação do Rock</title>
+  <link rel="stylesheet" href="style.css">
+   <link rel="icon" href="./images/12058318.png" type="image/png">
+</head>
+<body>
+
+  <header>
+    <div class="logo-area">
+      <button type="button" class="btn-voltar" onclick="voltarPagina()"> Voltar</button>
+      <a href="index.html" class="logo">
+        ESTAÇÃO DO ROCK
+        <span>ARTISTAS & BANDAS</span>
+      </a>
+    </div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="historia.html">História & Essência</a></li>
+        <li><a href="artistas.html" class="active">Artistas & Bandas</a></li>
+        <li><a href="generos.html">Gêneros & Músicas</a></li>
+        <li><a href="instrumentos.html">Instrumentos</a></li>
+        <li><a href="videos.html">Vídeos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 15px; margin-bottom: 16px;">
+      <h1 class="section-title" style="margin-bottom: 0;">Artistas & Bandas do Rock</h1>
+      <input type="text" id="busca-banda" onkeyup="filtrarBandas()" placeholder="Buscar banda, artista ou estilo..."
+             style="padding: 10px 14px; background: var(--bg-card); border: 1px solid var(--border); color: #fff; border-radius: 4px; width: 290px;">
+    </div>
+    <p class="lead-text">
+      Uma seleção ampla de grupos e artistas que moldaram diferentes épocas e vertentes do rock mundial e nacional.
+    </p>
+
+    <div class="cards-grid" id="lista-bandas">
+      <article class="card banda-card">
+        <img src="./images/7905085e2f5853170808fa0bae80e77c.jpg" class="foto-card">
+        <div class="card-body">
+          <span class="tag">Rock and Roll • EUA</span>
+          <h3>Chuck Berry</h3>
+          <p>Um dos principais arquitetos do rock and roll nos anos 1950, célebre por suas introduções de guitarra, postura de palco e letras sobre juventude e ritmo.</p>
+        </div>
+      </article>
+
+      <article class="card banda-card">
+        <img src="./images/imagesbtl.png" class="foto-card">
+        <div class="card-body">
+          <span class="tag">Invasão Britânica • Reino Unido</span>
+          <h3>The Beatles</h3>
+          <p>Transformaram a composição, os arranjos de estúdio e a cultura pop mundial nos anos 1960, transitando do rock direto para experimentos sofisticados.</p>
+        </div>
+      </article>
+
+      <article class="card banda-card">
+        <img src="./images/trs3.png" class="foto-card">
+        <div class="card-body">
+          <span class="tag">Blues Rock / Rock • Reino Unido</span>
+          <h3>The Rolling Stones</h3>
+          <p>Referência contínua de rock de atitude, riffs de guitarra entrelaçados e longevidade nos palcos desde o início dos anos 1960.</p>
+        </div>
+      </article>
+
+      <article class="card banda-card">
+        <img src="./images/jimi-hendrix-logo-png_seeklogo-306246.png" class="foto-card">
+        <div class="card-body">
+          <span class="tag">Psicodelia / Blues Rock • EUA</span>
+          <h3>Jimi Hendrix</h3>
+          <p>Revolucionou a técnica da guitarra elétrica com uso expressivo de distorção, feedback, dinâmica e improvisação de alta intensidade.</p>
+        </div>
+      </article>
+
+      <article class="card banda-card">
+        <img src="./images/lpd.png" class="foto-card">
+        <div class="card-body">
+          <span class="tag">Hard Rock • Reino Unido</span>
+          <h3>Led Zeppelin</h3>
+          <p>Combinou peso rítmico, raízes de blues, passagens acústicas e vocais potentes, definindo grande parte do vocabulário do hard rock nos anos 1970.</p>
+        </div>
+      </article>
+
+      <article class="card banda-card">
+        <img src="./images/bsbt.jpg" class="foto-card">
+        <div class="card-body">
+          <span class="tag">Heavy Metal • Reino Unido</span>
+          <h3>Black Sabbath</h3>
+          <p>Pioneiros do heavy metal em Birmingham, ficaram marcados por riffs graves, atmosferas sombrias e um som denso que influenciou dezenas de subgêneros.</p>
+        </div>
+      </article>
+
+      <article class="card banda-card">
+        <img src="./images/dp.jpg" class="foto-card">
+        <div class="card-body">
+          <span class="tag">Hard Rock • Reino Unido</span>
+          <h3>Deep Purple</h3>
+          <p>Destaque do hard rock clássico, unindo a guitarra afiada de Ritchie Blackmore ao órgão Hammond de Jon Lord e à cozinha pesada de Ian Paice e Roger Glover.</p>
+        </div>
+      </article>
+
+      <article class="card banda-card">
+        <img src="./images/pkf.jpg" class="foto-card">
+        <div class="card-body">
+          <span class="tag">Rock Progressivo • Reino Unido</span>
+          <h3>Pink Floyd</h3>
+          <p>Consagrou-se por álbuns conceituais, construção atmosférica, efeitos sonoros e letras reflexivas sobre alienação, tempo e mente humana.</p>
+        </div>
+      </article>
+
+      <article class="card banda-card">
+        <img src="./images/qn.jpg" class="foto-card">
+        <div class="card-body">
+          <span class="tag">Rock / Glam / Arena • Reino Unido</span>
+          <h3>Queen</h3>
+          <p>Uniu arranjos vocais elaborados, teatralidade, diversidade estilística e a presença de palco inesquecível de Freddie Mercury ao lado de Brian May, Roger Taylor e John Deacon.</p>
+        </div>
+      </article>
+
+      <article class="card banda-card">
+        <img src="./images/acdcc.png" class="foto-card">
+          <div class="card-body">
+          <span class="tag">Hard Rock • Austrália</span>
+          <h3>AC/DC</h3>
+          <p>Famosa pela objetividade rítmica, riffs diretos de guitarra base, batidas firmes e refrões feitos para grandes públicos.</p>
+        </div>
+      </article>
+
+      <article class="card banda-card">
+        <img src="./images/Logo RUSH em Estilo Retrô-Rock.png" class="foto-card">
+        <div class="card-body">
+          <span class="tag">Rock Progressivo • Canadá</span>
+          <h3>Rush</h3>
+          <p>Power trio admirado pela precisão técnica, compassos variados, arranjos ambiciosos e letras que abordavam ficção científica, filosofia e individualidade.</p>
+        </div>
+      </article>
+
+      <article class="card banda-card">
+        <img src="./images/rms2.jpg" class="foto-card">
+        <div class="card-body">
+          <span class="tag">Punk Rock • EUA</span>
+          <h3>Ramones</h3>
+          <p>Ícones do punk nova-iorquino com músicas rápidas, curtas, enérgicas e identidade visual marcante que impulsionaram o movimento punk global.</p>
+        </div>
+      </article>
+
+      <article class="card banda-card">
+        <img src="./images/cls.png" class="foto-card">
+        <div class="card-body">
+          <span class="tag">Punk / Pós-Punk • Reino Unido</span>
+          <h3>The Clash</h3>
+          <p>Expandiu os horizontes do punk incorporando reggae, ska, rockabilly e letras engajadas em questões sociais e políticas.</p>
+        </div>
+      </article>
+
+      <article class="card banda-card">
+        <img src="./images/irn.png" class="foto-card">
+        <div class="card-body">
+          <span class="tag">NWOBHM / Heavy Metal • Reino Unido</span>
+          <h3>Iron Maiden</h3>
+          <p>Um dos grandes nomes da nova onda do heavy metal britânico, conhecido pelas guitarras gêmeas harmonizadas, galopes rítmicos e narrativas épicas.</p>
+        </div>
+      </article>
+
+      <article class="card banda-card">
+        <img src="./images/mtl.jpg" class="foto-card">
+        <div class="card-body">
+          <span class="tag">Thrash Metal • EUA</span>
+          <h3>Metallica</h3>
+          <p>Liderou a explosão do thrash metal nos anos 1980 aliando velocidade, peso e precisão rítmica a um alcance comercial histórico nos anos 1990.</p>
+        </div>
+      </article>
+
+      <article class="card banda-card">
+        <img src="./images/nrv.png" class="foto-card">
+        <div class="card-body">
+          <span class="tag">Grunge • EUA</span>
+          <h3>Nirvana</h3>
+          <p>Figura central do movimento grunge de Seattle no início dos anos 1990, unindo melodia, tensão dinâmica e energia crua.</p>
+        </div>
+      </article>
+
+      <article class="card banda-card">
+        <img src="./images/prlj.webp" class="foto-card">
+        <div class="card-body">
+          <span class="tag">Grunge / Alternativo • EUA</span>
+          <h3>Pearl Jam</h3>
+          <p>Outro pilar da cena de Seattle, combinando peso de guitarra, herança do rock clássico e forte identidade ao vivo.</p>
+        </div>
+      </article>
+
+      <article class="card banda-card">
+        <img src="./images/sndg.jpg" class="foto-card">
+        <div class="card-body">
+          <span class="tag">Grunge / Metal Alternativo • EUA</span>
+          <h3>Soundgarden</h3>
+          <p>Conhecida por afinações alternativas, métricas irregulares, riffs pesados e alcance vocal marcante de Chris Cornell.</p>
+        </div>
+      </article>
+
+      <article class="card banda-card">
+        <img src="./images/os.png" class="foto-card">
+        <div class="card-body">
+          <span class="tag">Britpop / Alternativo • Reino Unido</span>
+          <h3>Oasis</h3>
+          <p>Protagonista do britpop nos anos 1990, com refrões grandiosos, influência clara do rock britânico clássico e forte impacto cultural.</p>
+        </div>
+      </article>
+
+      <article class="card banda-card">
+        <img src="./images/lgu.jpg" class="foto-card">
+        <div class="card-body">
+          <span class="tag">Rock Nacional • Brasil</span>
+          <h3>Legião Urbana</h3>
+          <p>Uma das bandas mais influentes do rock brasileiro, marcada por letras poéticas e sociais de Renato Russo e forte conexão com várias gerações.</p>
+        </div>
+      </article>
+
+      <article class="card banda-card">
+        <img src="./images/spra.jpg" class="foto-card">
+        <div class="card-body">
+          <span class="tag">Metal / Groove • Brasil</span>
+          <h3>Sepultura</h3>
+          <p>Referência mundial do metal brasileiro, conquistou projeção internacional combinando agressividade, percussão e elementos culturais brasileiros.</p>
+        </div>
+      </article>
+
+      <article class="card banda-card">
+        <img src="./images/om.jpg" class="foto-card">
+        <div class="card-body">
+          <span class="tag">Rock Nacional • Brasil</span>
+          <h3>Os Mutantes</h3>
+          <p>Pioneiros da experimentação, psicodelia e mistura de linguagens no rock brasileiro entre o fim dos anos 1960 e os anos 1970.</p>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    <p>Desenvolvido por: <strong>Thiago Machado de Lemos - 2DS🦇</strong> • Estação do Rock &copy; 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
